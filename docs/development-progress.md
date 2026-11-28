@@ -4,8 +4,7 @@
 
 -Created the GitHub repository and initial file structure.
 
--Re-soldering the GPS Module pins due to incorrect position.
-
+-Re-soldered the GPS Module pins due to incorrect position.
 -Soldered jumper wires to button.
 
 -Started developing the system firmware.
