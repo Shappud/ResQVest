@@ -6,3 +6,10 @@
 - Tested GPS Module.
 - Began developing the system firmware.
 - SIM800A Cant be tested as power source is unavailable.
+
+#11/29/26
+- All components have been tested.
+- Soldered Li-Po battery to the SIM800A as the power source.
+- Accidentally shorted the SIM800A hehehe oops.
+- Casing nlang jud.
+- Started coding the main code.
