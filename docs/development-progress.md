@@ -18,3 +18,6 @@
 
 #11/30/26
 - Started finding suitable waterproof enclosures.
+- Bought the suitable waterproof enclosure.
+- Drilled a hole through one of the enclosure clips for securing to the vest.
+- Exchanged button for TTP223 capacitive touch sensor to retain waterproofing.
