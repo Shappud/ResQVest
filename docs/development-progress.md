@@ -12,4 +12,7 @@
 - Soldered Li-Po battery to the SIM800A as the power source.
 - Accidentally shorted the SIM800A hehehe oops.
 - Casing nlang jud.
-- Started coding the main code.
+- Started coding the main system.
+
+#11/30/26
+- Started finding suitable waterproof enclosures.
